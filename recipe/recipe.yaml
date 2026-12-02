@@ -17,6 +17,9 @@ outputs:
     source:
       url: https://github.com/geoarrow/geoarrow-c/archive/refs/tags/geoarrow-c-python-${{ version }}.tar.gz
       sha256: 23ce95cd990deb35fbec9dbf476c4b818ff371d9256f20136d1edf543821639e
+      patches:
+        # https://github.com/geoarrow/geoarrow-c/pull/205
+        - 0001-install-windows-dlls-in-bin.patch
     build:
       script:
         file: build-lib
